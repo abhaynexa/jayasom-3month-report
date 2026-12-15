@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jayasom | Website & Organic Performance | Sep to Nov 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --white-purple:#f3eeff;--soft-purple:#e4d4ff;--techno-purple:#c9aaff;--luminous:#ae7fff;
+    --nexa:#9354ff;--wave:#683eb5;--night:#3e296b;--dark:#131321;--ink:#2a2340;--muted:#6b6385;--line:#e7ddfb;
+    color-scheme: light;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',-apple-system,Segoe UI,Roboto,sans-serif;background:var(--white-purple);color:var(--ink);line-height:1.5;padding-bottom:env(safe-area-inset-bottom,0px);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{background:linear-gradient(135deg,var(--dark) 0%,var(--night) 55%,var(--wave) 100%);color:#fff;padding:calc(40px + env(safe-area-inset-top,0px)) 0 44px}
+  .brandrow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  .wordmark{font-weight:700;letter-spacing:5px;font-size:22px;color:#fff}
+  .tag{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--techno-purple)}
+  h1{font-weight:600;font-size:30px;margin-top:26px;line-height:1.2}
+  .sub{margin-top:10px;color:var(--soft-purple);font-weight:300;font-size:15px}
+  .period{display:inline-block;margin-top:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:7px 16px;border-radius:30px;font-size:13px;font-weight:500}
+  section{padding:40px 0 10px}
+  .eyebrow{color:var(--nexa);font-weight:600;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+  h2{font-size:22px;font-weight:600;color:var(--night);margin:6px 0 4px}
+  .lead{color:var(--muted);font-size:14px;margin-bottom:22px;max-width:780px}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+  .kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 2px 10px rgba(104,62,181,.05)}
+  .kpi .lab{font-size:12px;color:var(--muted);font-weight:500;text-transform:uppercase;letter-spacing:.5px}
+  .kpi .val{font-size:28px;font-weight:700;color:var(--wave);margin-top:6px;line-height:1}
+  .kpi .note{font-size:12px;color:var(--muted);margin-top:6px}
+  .kpi.accent{background:linear-gradient(140deg,var(--nexa),var(--wave));border:none}
+  .kpi.accent .lab,.kpi.accent .note{color:rgba(255,255,255,.85)}
+  .kpi.accent .val{color:#fff}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(104,62,181,.05);margin-top:8px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  thead th{background:var(--night);color:#fff;font-weight:500;text-align:right;padding:12px 14px;white-space:nowrap}
+  thead th:first-child{text-align:left}
+  tbody td{padding:11px 14px;text-align:right;border-top:1px solid var(--line)}
+  tbody td:first-child{text-align:left;font-weight:500;color:var(--ink)}
+  tbody tr:nth-child(even){background:var(--white-purple)}
+  tbody tr.hl{background:var(--soft-purple)}
+  tbody tr.hl td:first-child{color:var(--night);font-weight:600}
+  .foot{font-size:12px;color:var(--muted);padding:10px 14px;background:#fff;border-top:1px solid var(--line)}
+  .vbars{display:flex;gap:26px;align-items:flex-end;height:220px;padding:20px 10px 0;background:#fff;border:1px solid var(--line);border-radius:14px;margin-top:8px}
+  .vbar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+  .vbar .col{width:60%;max-width:72px;border-radius:8px 8px 0 0;background:linear-gradient(180deg,var(--luminous),var(--nexa))}
+  .vbar .top{font-size:14px;font-weight:600;color:var(--wave);margin-bottom:6px}
+  .vbar .rate{font-size:11px;color:var(--muted)}
+  .vbar .xl{margin-top:10px;font-size:13px;font-weight:500;color:var(--ink)}
+  .hbars{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:8px}
+  .hrow{display:grid;grid-template-columns:210px 1fr 50px;align-items:center;gap:12px;margin:9px 0;font-size:13px}
+  .hrow .nm{color:var(--ink);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .track{background:var(--white-purple);border-radius:8px;height:18px;overflow:hidden}
+  .fill{height:100%;border-radius:8px;background:linear-gradient(90deg,var(--nexa),var(--luminous))}
+  .fill.org{background:linear-gradient(90deg,var(--wave),var(--nexa))}
+  .hrow .vv{text-align:right;font-weight:600;color:var(--wave)}
+  .funnels{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+  .funnel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .funnel.site{border-top:4px solid var(--nexa)}
+  .funnel.org{border-top:4px solid var(--wave)}
+  .funnel h4{font-size:14px;color:var(--night);font-weight:600;margin-bottom:2px}
+  .funnel .mo{font-size:12px;color:var(--muted);margin-bottom:14px}
+  .step{margin:8px 0}
+  .step .sl{display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:4px}
+  .step .sl .sn{color:var(--muted)}
+  .step .sl .sv{font-weight:600;color:var(--wave)}
+  .step .sbar{height:20px;border-radius:7px;background:linear-gradient(90deg,var(--nexa),var(--luminous))}
+  .funnel.org .step .sbar{background:linear-gradient(90deg,var(--wave),var(--luminous))}
+  .blocklabel{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#fff;background:var(--nexa);padding:5px 12px;border-radius:7px;margin:18px 0 10px}
+  .blocklabel.org{background:var(--wave)}
+  .twocol{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media(max-width:720px){.twocol,.funnels{grid-template-columns:1fr}.hrow{grid-template-columns:150px 1fr 46px}}
+  .notes{background:#fff;border:1px solid var(--line);border-left:4px solid var(--nexa);border-radius:12px;padding:20px 22px;margin-top:8px}
+  .notes .ni{padding:10px 0;border-top:1px dashed var(--line)}
+  .notes .ni:first-child{border-top:none;padding-top:0}
+  .notes .nt{font-weight:600;color:var(--night);font-size:14px}
+  .notes .nd{color:var(--muted);font-size:13px;margin-top:3px}
+  .notes .we{color:var(--wave);font-weight:500}
+  footer{background:var(--dark);color:var(--soft-purple);text-align:center;font-size:12px;padding:22px 0 calc(22px + env(safe-area-inset-bottom,0px));margin-top:44px}
+  .pill{display:inline-block;background:var(--soft-purple);color:var(--night);font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;margin-left:8px;vertical-align:middle}
+  .funnelchart{max-width:640px;margin:14px auto 0}
+  .fstage{margin:0 auto;color:#fff;text-align:center;padding:14px 16px;clip-path:polygon(0 0,100% 0,90% 100%,10% 100%)}
+  .fstage .fname{font-size:12px;letter-spacing:.5px;text-transform:uppercase;opacity:.92}
+  .fstage .fnum{font-size:26px;font-weight:700;line-height:1.1;margin-top:2px}
+  .fstage .fsub{font-size:12px;opacity:.92;margin-top:2px}
+  .fconv{text-align:center;font-size:11.5px;color:var(--muted);margin:6px 0;font-weight:500}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brandrow"><div class="wordmark">NEXA</div><div class="tag">Performance Report</div></div>
+    <h1>Jayasom | Website &amp; Organic Performance</h1>
+    <div class="sub">Website traffic, organic search, search visibility, HubSpot conversions and ecommerce funnel</div>
+    <div class="period">Reporting period: 1 September to 30 November 2026</div>
+  </div>
+</header>
+
+<!-- 01 OVERALL -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">01 &middot; Website Traffic</div>
+    <h2>Overall website performance</h2>
+    <p class="lead">All channels combined across the three month period. Users are counted once across the full window.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="lab">Sessions</div><div class="val">66,332</div></div>
+      <div class="kpi"><div class="lab">Total users</div><div class="val">39,234</div></div>
+      <div class="kpi"><div class="lab">New users</div><div class="val">62,867</div></div>
+      <div class="kpi"><div class="lab">Engaged sessions</div><div class="val">15,884</div></div>
+      <div class="kpi"><div class="lab">Engagement rate</div><div class="val">23.9%</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 CHANNELS -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">02 &middot; Channel Breakdown</div>
+    <h2>Traffic by channel</h2>
+    <p class="lead">Session share shows how each channel contributed to total visits. The paid social launch burst in September drives most of the period volume.</p>
+    <div class="card">
+      <table>
+        <thead><tr><th>Channel</th><th>Sessions</th><th>Session share</th><th>Total users</th><th>New users</th><th>Engaged</th><th>Eng. rate</th></tr></thead>
+        <tbody>
+          <tr><td>Paid Social</td><td>52,206</td><td>78.7%</td><td>30,783</td><td>53,509</td><td>9,530</td><td>18.3%</td></tr>
+          <tr><td>Direct</td><td>5,118</td><td>7.7%</td><td>3,821</td><td>3,891</td><td>3,059</td><td>59.8%</td></tr>
+          <tr><td>Paid Search</td><td>4,002</td><td>6.0%</td><td>2,599</td><td>3,563</td><td>655</td><td>16.4%</td></tr>
+          <tr class="hl"><td>Organic Search</td><td>2,906</td><td>4.4%</td><td>1,349</td><td>1,226</td><td>1,832</td><td>63.0%</td></tr>
+          <tr><td>Referral</td><td>620</td><td>0.9%</td><td>167</td><td>130</td><td>341</td><td>55.0%</td></tr>
+          <tr><td>Organic Social</td><td>553</td><td>0.8%</td><td>471</td><td>457</td><td>368</td><td>66.5%</td></tr>
+          <tr><td>Unassigned</td><td>111</td><td>0.2%</td><td>101</td><td>0</td><td>5</td><td>4.5%</td></tr>
+          <tr><td>AI Assistant</td><td>58</td><td>0.1%</td><td>45</td><td>41</td><td>35</td><td>60.3%</td></tr>
+          <tr><td>Cross-network</td><td>41</td><td>0.1%</td><td>37</td><td>40</td><td>19</td><td>46.3%</td></tr>
+          <tr><td>Email</td><td>37</td><td>0.1%</td><td>13</td><td>10</td><td>25</td><td>67.6%</td></tr>
+        </tbody>
+      </table>
+      <div class="foot">Among the main channels, Organic Search and Organic Social carry the highest engagement rates (63.0% and 66.5%). Channel rows are session scoped and sum marginally below the site total due to GA4 processing.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 ORGANIC -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">03 &middot; Organic Search</div>
+    <h2>Organic traffic</h2>
+    <p class="lead">Organic search delivered a steady base of high quality visits, with engagement rate improving each month.</p>
+    <div class="kpis">
+      <div class="kpi accent"><div class="lab">Organic sessions</div><div class="val">2,906</div><div class="note">Sep to Nov total</div></div>
+      <div class="kpi"><div class="lab">Total users</div><div class="val">1,349</div></div>
+      <div class="kpi"><div class="lab">New users</div><div class="val">1,226</div></div>
+      <div class="kpi"><div class="lab">Engaged sessions</div><div class="val">1,832</div></div>
+      <div class="kpi"><div class="lab">Engagement rate</div><div class="val">63.0%</div></div>
+    </div>
+    <div class="twocol" style="margin-top:22px">
+      <div>
+        <h4 style="font-size:14px;color:var(--night);margin-bottom:8px">Organic sessions by month</h4>
+        <div class="vbars">
+          <div class="vbar"><div class="top">1,025</div><div class="col" style="height:92%"></div><div class="xl">Sep</div><div class="rate">61.5% eng.</div></div>
+          <div class="vbar"><div class="top">962</div><div class="col" style="height:86%"></div><div class="xl">Oct</div><div class="rate">62.9% eng.</div></div>
+          <div class="vbar"><div class="top">931</div><div class="col" style="height:83%"></div><div class="xl">Nov</div><div class="rate">63.8% eng.</div></div>
+        </div>
+      </div>
+      <div>
+        <h4 style="font-size:14px;color:var(--night);margin-bottom:8px">Organic monthly detail</h4>
+        <div class="card" style="margin-top:0">
+          <table>
+            <thead><tr><th>Metric</th><th>Sep</th><th>Oct</th><th>Nov</th></tr></thead>
+            <tbody>
+              <tr><td>Sessions</td><td>1,025</td><td>962</td><td>931</td></tr>
+              <tr><td>Total users</td><td>502</td><td>495</td><td>470</td></tr>
+              <tr><td>New users</td><td>444</td><td>397</td><td>385</td></tr>
+              <tr><td>Engaged sessions</td><td>630</td><td>605</td><td>594</td></tr>
+              <tr class="hl"><td>Engagement rate</td><td>61.5%</td><td>62.9%</td><td>63.8%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 GSC BRANDED VS NON-BRANDED -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">04 &middot; Search Visibility</div>
+    <h2>Branded vs non-branded search <span class="pill">Source: Search Console</span></h2>
+    <p class="lead">Clicks and impressions from Google web search, split using Google Search Console's own branded and non-branded classification. Branded plus non-branded equals the Search Console total for the period.</p>
+    <div class="kpis">
+      <div class="kpi accent"><div class="lab">Branded clicks</div><div class="val">1,510</div><div class="note">28.4% CTR</div></div>
+      <div class="kpi accent"><div class="lab">Branded impressions</div><div class="val">5,313</div></div>
+      <div class="kpi"><div class="lab">Non-branded clicks</div><div class="val">874</div><div class="note">5.1% CTR</div></div>
+      <div class="kpi"><div class="lab">Non-branded impressions</div><div class="val">17,214</div></div>
+    </div>
+
+    <h4 style="font-size:14px;color:var(--night);margin:26px 0 8px">Branded vs non-branded (Sep to Nov)</h4>
+    <div class="card" style="margin-top:0">
+      <table>
+        <thead><tr><th>Segment</th><th>Clicks</th><th>Impressions</th><th>CTR</th></tr></thead>
+        <tbody>
+          <tr class="hl"><td>Branded</td><td>1,510</td><td>5,313</td><td>28.4%</td></tr>
+          <tr><td>Non-branded</td><td>874</td><td>17,214</td><td>5.1%</td></tr>
+          <tr class="hl"><td>Total</td><td>2,384</td><td>22,527</td><td>10.6%</td></tr>
+        </tbody>
+      </table>
+      <div class="foot">Split using Search Console's own classification. Branded plus non-branded equals the Search Console total for the period.</div>
+    </div>
+
+    <h4 style="font-size:14px;color:var(--night);margin:26px 0 8px">By month</h4>
+    <div class="card" style="margin-top:0">
+      <table>
+        <thead><tr><th>Month</th><th>Branded clicks</th><th>Branded impr.</th><th>Non-br. clicks</th><th>Non-br. impr.</th></tr></thead>
+        <tbody>
+          <tr><td>September</td><td>552</td><td>1,955</td><td>375</td><td>5,557</td></tr>
+          <tr><td>October</td><td>459</td><td>1,561</td><td>307</td><td>4,715</td></tr>
+          <tr><td>November</td><td>499</td><td>1,797</td><td>192</td><td>6,942</td></tr>
+          <tr class="hl"><td>Total</td><td>1,510</td><td>5,313</td><td>874</td><td>17,214</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 05 CONVERSIONS -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">05 &middot; Conversions (HubSpot)</div>
+    <h2>Form conversions <span class="pill">Source: HubSpot</span></h2>
+    <p class="lead">Form submissions recorded in HubSpot for contacts created in the period. Conversions are reported from HubSpot, which captures every form submission. Organic is attributed by HubSpot original source.</p>
+    <div class="kpis" style="max-width:520px">
+      <div class="kpi"><div class="lab">All form submissions</div><div class="val">86</div><div class="note">81 contacts, all channels</div></div>
+      <div class="kpi accent"><div class="lab">Organic form submissions</div><div class="val">20</div><div class="note">18 contacts, organic search</div></div>
+    </div>
+    <div class="twocol" style="margin-top:22px">
+      <div>
+        <h4 style="font-size:14px;color:var(--night);margin-bottom:8px">All conversions by form</h4>
+        <div class="hbars">
+          <div class="hrow"><div class="nm">Contact Us Form</div><div class="track"><div class="fill" style="width:100%"></div></div><div class="vv">21</div></div>
+          <div class="hrow"><div class="nm">Subscribe Now</div><div class="track"><div class="fill" style="width:90%"></div></div><div class="vv">19</div></div>
+          <div class="hrow"><div class="nm">TAIM Soft Opening RSVP</div><div class="track"><div class="fill" style="width:81%"></div></div><div class="vv">17</div></div>
+          <div class="hrow"><div class="nm">Download Brochure Form</div><div class="track"><div class="fill" style="width:67%"></div></div><div class="vv">14</div></div>
+          <div class="hrow"><div class="nm">Book Your Consultation</div><div class="track"><div class="fill" style="width:33%"></div></div><div class="vv">7</div></div>
+          <div class="hrow"><div class="nm">Get In Touch</div><div class="track"><div class="fill" style="width:19%"></div></div><div class="vv">4</div></div>
+          <div class="hrow"><div class="nm">Speak to a Nutritionist</div><div class="track"><div class="fill" style="width:14%"></div></div><div class="vv">3</div></div>
+          <div class="hrow"><div class="nm">Speak to a Nutritionist (AR)</div><div class="track"><div class="fill" style="width:5%"></div></div><div class="vv">1</div></div>
+        </div>
+      </div>
+      <div>
+        <h4 style="font-size:14px;color:var(--night);margin-bottom:8px">Organic conversions by form</h4>
+        <div class="hbars">
+          <div class="hrow"><div class="nm">Subscribe Now</div><div class="track"><div class="fill org" style="width:100%"></div></div><div class="vv">10</div></div>
+          <div class="hrow"><div class="nm">Contact Us Form</div><div class="track"><div class="fill org" style="width:40%"></div></div><div class="vv">4</div></div>
+          <div class="hrow"><div class="nm">Book Your Consultation</div><div class="track"><div class="fill org" style="width:30%"></div></div><div class="vv">3</div></div>
+          <div class="hrow"><div class="nm">Download Brochure Form</div><div class="track"><div class="fill org" style="width:30%"></div></div><div class="vv">3</div></div>
+        </div>
+        <div class="card" style="margin-top:16px">
+          <table>
+            <thead><tr><th>Source</th><th>Contacts</th><th>Submissions</th></tr></thead>
+            <tbody>
+              <tr><td>Direct</td><td>53</td><td>55</td></tr>
+              <tr class="hl"><td>Organic Search</td><td>18</td><td>20</td></tr>
+              <tr><td>Paid Search</td><td>4</td><td>4</td></tr>
+              <tr><td>Social Media</td><td>4</td><td>4</td></tr>
+              <tr><td>Referral</td><td>1</td><td>2</td></tr>
+              <tr><td>AI Referral</td><td>1</td><td>1</td></tr>
+            </tbody>
+          </table>
+          <div class="foot">Offline contacts (CRM imports) are excluded as they carry no web form submission.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 ECOMMERCE FUNNEL -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">06 &middot; Ecommerce Funnel</div>
+    <h2>Booking funnel &middot; October and November</h2>
+    <p class="lead">The booking journey from booking start to completed purchase, all channels. October and November are the first two complete months after ecommerce tracking went live in September. Step counts and conversion are exact; stage widths are indicative.</p>
+
+    <div class="funnelchart">
+      <div class="fstage" style="width:100%;background:linear-gradient(135deg,#ae7fff,#9354ff)">
+        <div class="fname">Booking Start</div><div class="fnum">2,597</div><div class="fsub">Oct 1,528 &middot; Nov 1,069</div>
+      </div>
+      <div class="fconv">12.6% continue to add to cart</div>
+      <div class="fstage" style="width:76%;background:linear-gradient(135deg,#9354ff,#7a49d6)">
+        <div class="fname">Add to Cart</div><div class="fnum">326</div><div class="fsub">Oct 194 &middot; Nov 132</div>
+      </div>
+      <div class="fconv">4.3% continue to payment</div>
+      <div class="fstage" style="width:54%;background:linear-gradient(135deg,#7a49d6,#683eb5)">
+        <div class="fname">Purchase Redirected</div><div class="fnum">14</div><div class="fsub">Oct 5 &middot; Nov 9</div>
+      </div>
+      <div class="fconv">28.6% complete purchase</div>
+      <div class="fstage" style="width:34%;background:linear-gradient(135deg,#683eb5,#3e296b)">
+        <div class="fname">Total Purchase</div><div class="fnum">4</div><div class="fsub">Oct 1 (test) &middot; Nov 3</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:24px">
+      <table>
+        <thead><tr><th>Funnel step</th><th>Total</th><th>Oct</th><th>Nov</th><th>Step conversion</th></tr></thead>
+        <tbody>
+          <tr><td>Booking Start</td><td>2,597</td><td>1,528</td><td>1,069</td><td>-</td></tr>
+          <tr><td>Add to Cart</td><td>326</td><td>194</td><td>132</td><td>12.6%</td></tr>
+          <tr><td>Purchase Redirected</td><td>14</td><td>5</td><td>9</td><td>4.3%</td></tr>
+          <tr class="hl"><td>Total Purchase</td><td>4</td><td>1</td><td>3</td><td>28.6%</td></tr>
+        </tbody>
+      </table>
+      <div class="foot">Step conversion is each stage against the stage above it. October's single purchase was an internal test, so confirmed purchases are 3, all in November, carrying 16,800 SAR of booking revenue (currency to be confirmed).</div>
+    </div>
+
+    <h4 style="font-size:14px;color:var(--night);margin:26px 0 8px">Purchases by channel (Oct to Nov)</h4>
+    <div class="card" style="margin-top:0">
+      <table>
+        <thead><tr><th>Channel</th><th>Purchases</th><th>Revenue (SAR)</th></tr></thead>
+        <tbody>
+          <tr class="hl"><td>Organic Search</td><td>2</td><td>12,000</td></tr>
+          <tr><td>Direct</td><td>1</td><td>4,800</td></tr>
+          <tr><td>Referral (internal test)</td><td>1</td><td>0</td></tr>
+          <tr class="hl"><td>Confirmed total</td><td>3</td><td>16,800</td></tr>
+        </tbody>
+      </table>
+      <div class="foot">The Referral purchase was October's internal test and is excluded from the confirmed total. Organic search drove two of the three confirmed bookings and the majority of revenue.</div>
+    </div>
+
+    <h4 style="font-size:14px;color:var(--night);margin:26px 0 8px">Top retreats selected (Oct to Nov)</h4>
+    <div class="card" style="margin-top:0">
+      <table>
+        <thead><tr><th>Retreat</th><th>Viewed</th><th>Selected</th><th>Purchased</th><th>Revenue (SAR)</th></tr></thead>
+        <tbody>
+          <tr><td>Essence of Jayasom</td><td>1,730</td><td>1,175</td><td>0</td><td>0</td></tr>
+          <tr class="hl"><td>Essence Of Winter</td><td>699</td><td>443</td><td>3</td><td>16,800</td></tr>
+          <tr><td>Saudi Residents 15% Off</td><td>277</td><td>108</td><td>0</td><td>0</td></tr>
+          <tr><td>Zulal Wellness Guests</td><td>34</td><td>18</td><td>0</td><td>0</td></tr>
+        </tbody>
+      </table>
+      <div class="foot">Viewed and selected use the view_retreat and select_retreat events (English and Arabic pages combined). Essence of Jayasom draws the most interest, while the seasonal Essence Of Winter holds all three confirmed bookings. Saudi Residents and Zulal Wellness are rate plans rather than separate retreats.</div>
+    </div>
+
+    <h4 style="font-size:14px;color:var(--night);margin:26px 0 8px">Top rooms selected (Oct to Nov)</h4>
+    <div class="card" style="margin-top:0">
+      <table>
+        <thead><tr><th>Room</th><th>Viewed</th><th>Selected</th><th>Purchased</th><th>Revenue (SAR)</th></tr></thead>
+        <tbody>
+          <tr class="hl"><td>One Bedroom Terrace Room, Sea View</td><td>550</td><td>251</td><td>3</td><td>16,800</td></tr>
+          <tr><td>One Bedroom Pool Villa, Beachfront</td><td>372</td><td>36</td><td>0</td><td>0</td></tr>
+          <tr><td>One Bedroom Terrace Room, Accessible (Wheelchair)</td><td>196</td><td>5</td><td>0</td><td>0</td></tr>
+          <tr><td>One Bedroom Terrace Room, Accessible (VisionHearing)</td><td>259</td><td>4</td><td>0</td><td>0</td></tr>
+          <tr><td>One Bedroom Terrace Room, VisionHearing</td><td>188</td><td>4</td><td>0</td><td>0</td></tr>
+        </tbody>
+      </table>
+      <div class="foot">Room selected is the add-to-cart count. The Sea View terrace room dominates selection and holds all three confirmed bookings. Accessible rooms appear under slightly different labels across retreats and are worth standardising. The October test product is excluded.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Prepared by NEXA &middot; Data from Google Analytics 4, Google Search Console and HubSpot via Windsor.ai &middot; Period 1 Sep to 30 Nov 2026</div>
+</footer>
+
+</body>
+</html>
